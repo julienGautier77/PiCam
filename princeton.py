@@ -1243,6 +1243,6 @@ if __name__ == "__main__":
     
     appli = QApplication(sys.argv)
     appli.setStyleSheet(qdarkstyle.load_stylesheet(qt_api='pyqt6'))
-    e = ROPPER(cam='ProEM',motRSAI=False,spectro=False)
+    e = ROPPER(cam='ProEM',motRSAI=False,spectro=False,crossSection=False)
     e.show()
     appli.exec_()       
